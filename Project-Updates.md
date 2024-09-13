@@ -1,6 +1,6 @@
 Welcome to the wiki page of Group 10 of the course 0HM310 Automotive Societal Factors!
 
-Here, we will post one or more updates per week to update you on our progress. An overview of our project can be found in the second wiki page.
+Here, we will post one or more updates per week to update you on our progress. An overview of our project can be found in the _project overview_ page.
 
 ## Week 1:
 ### Friday 6 September:
