@@ -18,8 +18,9 @@ We plan on discussing this with the course supervisors during the upcoming tutor
 
 ### Friday 13 September:
 During this tutorial we came up with the simulation/experience that we want to create for the project:
-* While driving on the highway, there will be some kind of obstruction (either an accident or road work). Therefore, the _Highway Administration_ has closed some of the lanes. This results in a mixed-scenario, where both autonomous and human-operated vehicles must merge to the remaining lane(s).
-* The lane closure will be indicated by a electronic matrix signs above each lane mounted on a 'bridge'. This requires us to create such a matrix bridge in Unity as a 'component'.
+* While driving on the highway, there will be some kind of obstruction (either an accident or road work). Therefore, the _Highway Administration_ has closed one or multiple lane(s). This results in a scenario, where both autonomous and human-operated vehicles must merge to the remaining lane(s).
+* The lane closure will be indicated by electronic matrix signs above each lane mounted on a 'bridge'. This requires us to create such a matrix bridge in Unity as a 'component'.
 * As discussed in todays tutorial with Pavlo, the information from the matrix bridge will have to be 'read' by creating a script that is able to fetch information of a specific component based on the position of the component (to make sure that first the information of the first matrix bridge is read, followed by the information of the next matrix bridge, etc.).
+* The autonomous cars must be able to use the matrix information to smoothly merge to the open lane(s). The solution might involve some kind of cooperative driving between the autonomous cars.
 
-However, we noticed that we must first understand _Unity_ and the _Coupled Sim_ better, before we are able to start actual work on the scenario.
+There was relatively limited time ask questions to Pavlo, so the question about switching between manual operation and autonomous driving remains unanswered. We noticed that we must first understand _Unity_ and the _Coupled Sim_ better, before we are able to start actual work on the scenario. The upcoming week we will focus on this.
