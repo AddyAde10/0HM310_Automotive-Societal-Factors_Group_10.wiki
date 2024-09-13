@@ -15,3 +15,11 @@ After the second lecture, we had our first actual group meeting. Laurens & Daan 
 2. The VR simulation/experience starts in autonomous mode. This does not require the need of mode switching, but might not allow us to showcase the theories and principals covered throughout the course.
 
 We plan on discussing this with the course supervisors during the upcoming tutorial.
+
+### Friday 13 September:
+During this tutorial we came up with the simulation/experience that we want to create for the project:
+* While driving on the highway, there will be some kind of obstruction (either an accident or road work). Therefore, the _Highway Administration_ has closed some of the lanes. This results in a mixed-scenario, where both autonomous and human-operated vehicles must merge to the remaining lane(s).
+* The lane closure will be indicated by a electronic matrix signs above each lane mounted on a 'bridge'. This requires us to create such a matrix bridge in Unity as a 'component'.
+* As discussed in todays tutorial with Pavlo, the information from the matrix bridge will have to be 'read' by creating a script that is able to fetch information of a specific component based on the position of the component (to make sure that first the information of the first matrix bridge is read, followed by the information of the next matrix bridge, etc.).
+
+However, we noticed that we must first understand _Unity_ and the _Coupled Sim_ better, before we are able to start actual work on the scenario.
