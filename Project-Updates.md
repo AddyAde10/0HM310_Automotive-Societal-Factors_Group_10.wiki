@@ -31,5 +31,9 @@ We started this meeting with discussing what we discovered about the  _Coupled S
 
 ![Screenshot 2024-09-22 115612](https://github.com/user-attachments/assets/fb20e6ed-3949-4a70-b9da-27ffe90913b2)
 
-Now that we have a bit better understanding of the _Coupled Sim_, we feel ready to start working on implemanting the scenario in the simulator. We defided the work for this week into three seperate tasks:
-1. 
+Now that we have a bit better understanding of the _Coupled Sim_ and how to proceed with the project, we feel ready to start working on implemanting the scenario in the simulator. We defided the work for this week into three seperate tasks:
+1. Create waypoints along the path shown in the image -> Aditya.
+2. Add _Ego_ cars (NPC's) along the path -> Daan.
+3. Update the start scene to make the simulator start at the position indicated in the image - Laurens.
+
+### Friday 20 September:
