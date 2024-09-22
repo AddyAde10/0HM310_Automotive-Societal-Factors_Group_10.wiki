@@ -29,6 +29,7 @@ There was relatively limited time ask questions to Pavlo, so the question about 
 ### Tuesday 17 September:
 We started this meeting with discussing what we discovered about the  _Coupled Sim_. Aditya seemed to have the best understanding and explained some final things to Laurens and Daan. The group continued by making the following sketch as guidelines for the project:
 
-![image](https://github.com/user-attachments/assets/706a428f-8ae3-49f4-903d-e7a6cd2de985)
+![Screenshot 2024-09-22 115612](https://github.com/user-attachments/assets/fb20e6ed-3949-4a70-b9da-27ffe90913b2)
+
 Now that we have a bit better understanding of the _Coupled Sim_, we feel ready to start working on implemanting the scenario in the simulator. We defided the work for this week into three seperate tasks:
 1. 
