@@ -24,3 +24,10 @@ During this tutorial we came up with the simulation/experience that we want to c
 * The autonomous cars must be able to use the matrix information to smoothly merge to the open lane(s). The solution might involve some kind of cooperative driving between the autonomous cars.
 
 There was relatively limited time ask questions to Pavlo, so the question about switching between manual operation and autonomous driving remains unanswered. We noticed that we must first understand _Unity_ and the _Coupled Sim_ better, before we are able to start actual work on the scenario. The upcoming week we will focus on this.
+
+## Week 3:
+### Tuesday 17 September:
+We started this meeting with discussing what we discovered about the  _Coupled Sim_. Aditya seemed to have the best understanding and explained some final things to Laurens and Daan. The group continued by making the following sketch as guidelines for the project:
+![image](https://github.com/user-attachments/assets/706a428f-8ae3-49f4-903d-e7a6cd2de985)
+Now that we have a bit better understanding of the _Coupled Sim_, we feel ready to start working on implemanting the scenario in the simulator. We defided the work for this week into three seperate tasks:
+1. 
