@@ -37,7 +37,7 @@ Now that we have a bit better understanding of the _Coupled Sim_ and how to proc
 3. Update the start scene to make the simulator start at the position indicated in the image - Laurens.
 
 ### Friday 20 September:
-Daan was sick today, so he was not able to attend the tutorial. Luckily, Aditya and Laurens were present and continued with their work on the project. 
+Daan was sick today, so he was not able to attend the tutorial. Luckily, Aditya and Laurens were present and continued with their work on the project. Laurens' Unity suddenly did not work anymore. During the tutorial he did not find a solution ,so he needs to reinstall everything for next week.
 
 ## Week 4:
 ### Tuesday 24 September:
