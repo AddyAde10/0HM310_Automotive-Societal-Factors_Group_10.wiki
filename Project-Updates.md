@@ -37,3 +37,14 @@ Now that we have a bit better understanding of the _Coupled Sim_ and how to proc
 3. Update the start scene to make the simulator start at the position indicated in the image - Laurens.
 
 ### Friday 20 September:
+Daan was sick today, so he was not able to attend the tutorial. Luckily, Aditya and Laurens were present and continued with their work on the project. 
+
+## Week 4:
+### Tuesday 24 September:
+After today's lecture, we continued working on the tasks from last week. During the weekend, Aditya managed to change the path of the autonomous car to drive on the highway from the startpoint to halfway across the highway. However, the driven path is not so smooth, as the vehicle drives in straight lines from waypoint to waypoint. Although this is a simple fix, it will be quite time consuming, as he will just add more waypoint along the path.
+
+Seperately, Laurens managed to get the scene to start at the desired location and then continued to help with Daan's task.
+
+Daan tried to spawn NPC cars in to the simulator. He took the work from Pavlo's _trust_ repository as example, but did not manage to get it to work. Since there will not be a tutorial this week due to Momentum, he decided not to wait for the tutorial of next week and sent Pavlo an email to ask for help. He shared a different repository with an example of a driving NPC car. Today, with some help from Laurens, Daan managed to spawn a car in the sim and make it do a lap around the highway. Similarly to Aditya's problem, this lap is not smooth, so it will require more waypoints.
+
+Whilst brainstorming about the project today, we noticed that we still sometimes think of the project as a programming task and struggle to keep it a project that focusses on creating an experience/simulation. Therefore we find it a bit difficult to judge if our project is difficult enough or if we should add more to the project. We will ask this during next weeks tutorial and for now continue working on the tasks described above.
