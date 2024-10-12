@@ -51,7 +51,16 @@ Whilst brainstorming about the project today, we noticed that we still sometimes
 
 ## Week 5:
 ### Tuesday 1 October:
-
+In the weekend, the issues with the smoothness of the trajectory were solved by adding more waypoints. Although this was a simple task, it took quite some time as each waypoint had to be adjusted by trail-and-error. Besides, we couldn't make much more progress, as we struggled with how to continue our project whilst keeping in mind human centred design and could not ask Pavlo for help as there was no tutorial last week and next Friday. We did agree that we need some kind of method to test how people experience the simulation and plan to use a time/distance measurement to determine when people feel unsafe in the simulation.
 
 ### Friday 4 October:
-As some of the group members could not meet on Friday and there was no tutorial, we decided to continue working on our own. Laurens worked on working out the project details in more detail (see _Project Overview_)
+As some of the group members could not meet on Friday and there was no tutorial, we decided to continue working on our own. Laurens worked on working out the project in more detail (see _Project Overview_). We believed this was necessary to get a better idea of how to proceed with implementing human centred design.
+
+## Week 6:
+### Tuesday 8 October:
+As there was no lecture in class and people were again busy with other projects, we did not meet in person. Aditya will be trying to understand how to implement a time/distance measurement, Daan will work on the matrix signs and Laurens will continue brainstorming.
+
+### Friday 11 October:
+Today we finally had the opportunity to ask questions again to Pavlo. He explained that it would be sufficient to show one simulation experience, and not for example a big test similar to he has shown in his tutorial slides. We can apply human centred design by e.g. looking at previous research and common sense. Therefore, we came up with the idea to start with HMI that visually shows a warning to the user of the experience that the merging will start. This is explained in more detail in the _Project Overview_ page.
+
+Practically, the matrix signs are as good as finished. This allows us to finish the "environment" of the simulation and define the final path of all the cars. Laurens made good progress on implementing a time measurement and got some helpful suggestions from Pavlo. Daan will finish the matrix signs and the vehicle paths. Aditya started working on understanding the HMI's. 
