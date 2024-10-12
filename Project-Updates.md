@@ -48,3 +48,10 @@ Seperately, Laurens managed to get the scene to start at the desired location an
 Daan tried to spawn NPC cars in to the simulator. He took the work from Pavlo's _trust_ repository as example, but did not manage to get it to work. Since there will not be a tutorial this week due to Momentum, he decided not to wait for the tutorial of next week and sent Pavlo an email to ask for help. He shared a different repository with an example of a driving NPC car. Today, with some help from Laurens, Daan managed to spawn a car in the sim and make it do a lap around the highway. Similarly to Aditya's problem, this lap is not smooth, so it will require more waypoints.
 
 Whilst brainstorming about the project today, we noticed that we still sometimes think of the project as a programming task and struggle to keep it a project that focusses on creating an experience/simulation. Therefore we find it a bit difficult to judge if our project is difficult enough or if we should add more to the project. We have some ideas for that, which are described in the project overview page. We will ask about this during next weeks tutorial and for now continue working on the tasks described above. 
+
+## Week 5:
+### Tuesday 1 October:
+
+
+### Friday 4 October:
+As some of the group members could not meet on Friday and there was no tutorial, we decided to continue working on our own. Laurens worked on working out the project details in more detail (see _Project Overview_)
